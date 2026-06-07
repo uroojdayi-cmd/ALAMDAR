@@ -1,0 +1,143 @@
+Design Requirements
+Fully responsive for mobile, tablet, and desktop
+Use modern UI/UX principles
+Professional color palette:
+Blue
+White
+Gold accents
+Smooth animations and hover effects
+Sticky navigation bar
+Smooth scrolling
+Elegant typography using Google Fonts
+Font Awesome icons
+Fast loading and SEO-friendly structure
+Website Structure (Single Page)
+Create the following sections in one scrolling webpage:
+Header/Navbar
+School logo
+School name
+Navigation links:
+Home
+About
+Facilities
+Admissions
+Gallery
+Registration
+Contact
+Responsive hamburger menu for mobile
+Hero Section
+Include:
+Full-screen banner image
+Dark overlay
+Main heading: “Admissions Open 2026–27”
+Subheading: “Building Bright Futures Through Quality Education”
+“Apply Now” button
+“Contact Us” button
+Smooth fade-in animations
+About Section
+Include:
+School introduction
+Mission and vision
+Principal’s message
+Brief educational philosophy
+Use modern responsive cards or layout.
+Facilities Section
+Create animated cards for:
+Smart Classrooms
+Computer Lab
+Science Lab
+Library
+Sports Facilities
+Experienced Teachers
+Each card should contain:
+Icon
+Title
+Short description
+Hover effect
+Achievements Section
+Add animated counters for:
+Number of Students
+Qualified Teachers
+Awards
+Years of Excellence
+Admissions Section
+Include:
+Admission open announcement
+Admission process
+Eligibility criteria
+Required documents
+Fee structure table
+Important dates
+“Register Now” call-to-action button
+Registration Form Section
+Create a stylish student admission form with:
+Student Name
+Father Name
+Mother Name
+Date of Birth
+Gender
+Class Applying For
+Address
+Phone Number
+Email
+Previous School
+File Upload
+Submit Button
+Requirements:
+JavaScript form validation
+Success message after submission
+Responsive design
+Gallery Section
+Create a responsive image gallery containing:
+Campus photos
+Classroom photos
+Sports activities
+Events
+Labs
+Add:
+Grid layout
+Hover zoom effects
+Lightbox preview animation
+Testimonials Section
+Include:
+Parent testimonials
+Student feedback
+Star ratings
+Slider or animated testimonial cards
+News & Events Section
+Show:
+Latest school announcements
+Upcoming events
+Admission notices
+Use animated cards or ticker effects.
+Contact Section
+Include:
+School address
+Phone number
+Email address
+Embedded Google Map
+Contact form
+Social media icons
+Add:
+Floating WhatsApp chat button
+Footer
+Include:
+Quick links
+Copyright notice
+Social media links
+Admission notice
+Back-to-top button
+Additional Features
+Loading animation
+Scroll reveal animations
+Auto-changing hero background images
+Modern glassmorphism or soft-shadow design
+Clean and maintainable code
+Final Output Requirement
+Generate:
+Complete ready-to-run single HTML file
+Embedded CSS and JavaScript
+Professional modern school website
+Attractive admission landing page
+Realistic placeholder content and images
+The final result should look like a premium modern international school website designed for real admission campaigns.
